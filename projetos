@@ -1,0 +1,61 @@
+# mensagem de boas vindas  
+
+print ('olá jhenyffer ribeiro, seja bem vinda!')  
+
+ 
+
+# entrada de dados  
+
+valordopedido=float(input('valor do pedido?:')) 
+
+quantidadedeparcelas = int(input('digite a quantidade de parcelas que voce deseja:'))  
+
+ 
+
+if quantidadedeparcelas < 4 : 
+
+  juros = 0.00  
+
+ 
+
+elif quantidadedeparcelas >=4 and quantidadedeparcelas <6:  
+
+  juros = 0.04  
+
+ 
+
+elif quantidadedeparcelas >=6 and quantidadedeparcelas <9:  
+
+  juros = 0.08 
+
+ 
+
+elif quantidadedeparcelas >=9 and quantidadedeparcelas <13: 
+
+  juros = 0.16  
+
+ 
+
+else: juros= 0.32  
+
+ 
+
+# valor com juros 
+
+valortotal = valordopedido * (1 + juros) 
+
+ 
+
+# valor da parcela 
+
+valordaparcela = valortotal/ quantidadedeparcelas 
+
+ 
+
+# saida  
+
+print ('Valor total com juros: R$ {:.2f}'. format(valortotal)) 
+
+print ('Valor de cada parcela: R$ {:.2f}'. format( valordaparcela)) 
+
+ 
